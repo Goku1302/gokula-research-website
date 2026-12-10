@@ -1,58 +1,211 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gokula | Research Portfolio</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 900px;
-      margin: 80px auto;
-      padding: 24px;
-      line-height: 1.7;
-      color: #243247;
-      background: #f7f9fc;
-    }
-    h1 { color: #155e75; }
-    section {
-      background: white;
-      padding: 24px;
-      margin: 20px 0;
-      border-radius: 12px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gokula Krishnan Jolin Ganesan | Green Hydrogen, Geothermal and Groundwater</title>
+<meta name="description" content="Gokula Krishnan Jolin Ganesan, M.Tech. Geoexploration at IIT Bombay: green hydrogen, geothermal energy, groundwater and mining hydrogeology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef0ea;--ink:#1c2a2d;--mute:#56676a;--line:#c5cdc6;--water:#0f5a63;--sulfur:#b9921a;--card:#f8f9f5}
+@media (prefers-color-scheme:dark){:root{--bg:#121b1d;--ink:#e4e9e3;--mute:#9fb0b1;--line:#2c3d40;--water:#58b4bf;--sulfur:#e0b83a;--card:#182326}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.7 "Public Sans",system-ui,sans-serif}
+a{color:var(--water)}
+a:focus-visible{outline:3px solid var(--sulfur);outline-offset:3px}
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{max-width:1080px;margin:0 auto;padding:.9rem 1.5rem;display:flex;gap:1.3rem;flex-wrap:wrap;align-items:center}
+nav b{font:600 1.1rem Spectral,serif;margin-right:auto}
+nav a{text-decoration:none;color:var(--mute);font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem}
+.log{display:grid;grid-template-columns:84px 1fr;gap:0 1.5rem;border-top:1px solid var(--line)}
+.depth{position:relative;border-right:2px solid var(--water);padding:2.5rem 1rem 2.5rem 0;font-size:.85rem;color:var(--mute);text-align:right}
+.depth span{position:sticky;top:5rem;display:block}
+.depth::after{content:"";position:absolute;right:-7px;top:2.7rem;width:12px;height:12px;border-radius:50%;background:var(--sulfur);border:2px solid var(--bg)}
+.body{padding:2.5rem 0 3rem;min-width:0}
+h1{font:800 clamp(2.4rem,6vw,4.2rem)/1.05 Spectral,serif;letter-spacing:-.02em;margin:0 0 1rem}
+h2{font:600 clamp(1.6rem,3.5vw,2.2rem)/1.2 Spectral,serif;margin:0 0 1rem}
+h3{font:600 1.15rem/1.3 Spectral,serif;margin:1.6rem 0 .2rem}
+p{max-width:64ch;margin:0 0 1rem}
+.lead{font:400 1.25rem/1.55 Spectral,serif;color:var(--mute);max-width:48ch}
+.meta{color:var(--mute);font-size:.92rem;margin:0 0 .4rem}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center}
+figure{margin:0}
+figure img{width:100%;height:auto;display:block;border-radius:4px;background:var(--card)}
+figcaption{font-size:.8rem;color:var(--mute);margin-top:.4rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--water)}
+.btn.main{background:var(--water);color:var(--bg)}
+.btn.alt{color:var(--water)}
+ul.plain{padding-left:1.1rem;max-width:64ch;margin:.3rem 0 0}
+ul.plain li{margin-bottom:.4rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:1rem}
+.cols div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--sulfur);padding:1rem 1.3rem}
+.cols h3{margin-top:0}
+.cols ul{margin:.3rem 0 0;padding-left:1.1rem;font-size:.97rem}
+.split{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:start}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mute);font-size:.85rem}
+@media(max-width:760px){.hero,.split{grid-template-columns:1fr}.log{grid-template-columns:56px 1fr;gap:0 .9rem}}
+</style>
 </head>
 <body>
-  <h1>Gokula Krishnan J G</h1>
-  <p>Geothermal Energy | Hydrogeology |
-     Geochemistry | Numerical Modelling</p>
+<header class="top"><nav>
+<b>Gokula Krishnan J G</b>
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#honors">Honors</a><a href="#contact">Contact</a>
+</nav></header>
 
-  <section>
-    <h2>About Me</h2>
-    <p>Welcome to my academic and research portfolio.</p>
-  </section>
+<main class="wrap">
+<section class="log" id="top">
+<div class="depth"><span>0 m<br>Surface</span></div>
+<div class="body hero">
+<div>
+<h1>Gokula Krishnan Jolin Ganesan</h1>
+<p class="lead">Masters (Geoscience), Green Hydrogen, Fuel Cell Research, (Groundwater × Mining × Geothermal) | IIT Bombay</p>
+<p class="meta">Greater Madurai Area</p>
+<div class="btns"><a class="btn main" href="#about">About me</a><a class="btn alt" href="Gokula-Krishnan-JG-Resume.pdf">Download resume (PDF)</a></div>
+</div>
+<figure>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Prismatic_Spring_and_Midway_Geyser_Basin_from_above.jpg?width=900" alt="Aerial view of a large, colourful hot spring and geyser basin" width="900" height="593" loading="eager">
+<figcaption>Hydrothermal spring, Yellowstone. <a href="https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_and_Midway_Geyser_Basin_from_above.jpg">Wikimedia Commons</a></figcaption>
+</figure>
+</div>
+</section>
 
-  <section>
-    <h2>Research Interests</h2>
-    <ul>
-      <li>Geothermal resource assessment</li>
-      <li>Hydrogeology and reservoir modelling</li>
-      <li>Aqueous geochemistry</li>
-      <li>Green hydrogen and sustainable energy</li>
-    </ul>
-  </section>
+<section class="log" id="about">
+<div class="depth"><span>200 m<br>About</span></div>
+<div class="body split">
+<div>
+<h2>Summary</h2>
+<p>I'm helping kick-start a Green Hydrogen Lab at IIT Bombay, working on hydrothermal reservoirs, aquifer modelling, and methods to extract heat from rocks for hydrogen production and rapid, on-demand in situ use at or near the wellhead. Sustainable feedstocks help lower carbon footprints. I am a systems thinker by habit, working at the intersection of groundwater, mining hydrogeology, and geothermal energy: three domains everyone treats as separate, but that run on the same physics and chemistry: fluid flow through porous or fractured rock, water-rock interaction, and resource sustainability under pressure (literally and otherwise).</p>
+<p>Currently, I'm an M.Tech. candidate in Geoexploration at IIT Bombay, appraising the Manuguru-Pagaderu low-enthalpy geothermal field in Telangana. I use classical aqueous geothermometry (quartz, chalcedony, Na-K-Ca, Piper/Giggenbach) to estimate reservoir temperature, then test something less conventional: using geothermal water to generate hydrogen on demand near the wellhead: no electrolysis, no grid dependency, and no storage or transport overhead.</p>
+<p>Before this, I worked on groundwater modelling: 37 monitoring wells and a decade of data in Jodhpur (ModelMuse/USGS); MAR siting across 30 wells for a Tamil Nadu recharge programme (Visual MODFLOW Flex, MODFLOW 6); and a uranium-mining contamination risk assessment in Tumalapalle. For the latter, I combined satellite LULC change detection (Google Earth Engine) with UCIL borehole records to flag where groundwater was actually at risk. Two-time IAH Italy / SYMPLE s.r.l. scholarship recipient for numerical groundwater modelling. TA-ing applied hydrogeology for 60+ students.</p>
+<p>Building toward funded PhD positions, research contracts, or graduate technical roles in groundwater consulting, mining hydrogeology, or geothermal resource development, ideally somewhere geothermal isn't a footnote: New Zealand, Australia, Japan, Malaysia, or Indonesia. If you're hiring or want to collaborate on subsurface work in any of these spaces, let's talk.</p>
+</div>
+<figure>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/NesjavellirPowerPlant_edit2.jpg?width=800" alt="Geothermal power plant with steam rising from pipes in an Icelandic landscape" width="800" height="600" loading="lazy">
+<figcaption>Nesjavellir geothermal plant, Iceland. <a href="https://commons.wikimedia.org/wiki/File:NesjavellirPowerPlant_edit2.jpg">Wikimedia Commons</a></figcaption>
+</figure>
+</div>
+</section>
 
-  <section>
-    <h2>Projects</h2>
-    <p>Geothermal research, scientific tools and
-       numerical modelling projects.</p>
-  </section>
+<section class="log" id="experience">
+<div class="depth"><span>600 m<br>Experience</span></div>
+<div class="body">
+<h2>Experience</h2>
 
-  <section>
-    <h2>Contact</h2>
-    <p>Academic collaborations and research enquiries.</p>
-  </section>
+<h3>IBA AAPG Team Lead</h3>
+<p class="meta">Indian Institute of Technology Bombay · December 2026 to present</p>
+<p>Imperial Barrel Award 2027, Geothermal Track. Department of Earth Sciences, IIT Bombay.</p>
+
+<h3>Teaching Assistant</h3>
+<p class="meta">Department of Earth Sciences, IIT Bombay · July 2025 to present</p>
+<ul class="plain">
+<li>Provided real-time laboratory supervision, instrumentation troubleshooting, and subsurface data interpretation guidance across Applied Geophysics and Hydrogeology labs for 60+ M.Sc. Applied Geology and B.S. Applied Geophysics personnel.</li>
+<li>Digitized and standardized technical lab SOPs, interpretation workflows.</li>
+</ul>
+
+<h3>Project Associate</h3>
+<p class="meta">Office of Industrial Consultancy and Sponsored Research, School of Sustainability, IIT Madras · March 2025 to May 2025</p>
+<ul class="plain">
+<li>Ran transient groundwater-flow models (Visual MODFLOW Flex, MODFLOW 6) across ~30 monitoring wells for a decadal+ MAR depletion study (2010 to 2020, extended to 2025).</li>
+<li>Converted the modelling output into siting recommendations for Managed Aquifer Recharge structures.</li>
+</ul>
+
+<h3>Junior Resource Person</h3>
+<p class="meta">National Institute of Hydrology, Jodhpur · August 2024 to February 2025</p>
+<ul class="plain">
+<li>Modelled Jodhpur City's decadal groundwater behaviour (2014 to 2024) across 37 wells in ModelMuse (USGS); zoned the city into high/medium/low flood-risk areas off major-ion hydrochemistry.</li>
+<li>Built a live Google My Maps asset inventory covering 7+ field campaigns along the Jojari River.</li>
+<li>Trained 30 participants in QGIS/RUSLE soil-erosion workflows, now a standing regional training template.</li>
+</ul>
+
+<h3>Research Intern</h3>
+<p class="meta">Department of CIE, IIT Jodhpur · June 2024 to July 2024</p>
+<ul class="plain"><li>Built groundwater contamination models for Jodhpur City to inform sustainable groundwater-management interventions; recognised for performance in technical delivery.</li></ul>
+
+<h3>Research Intern</h3>
+<p class="meta">PRL Ahmedabad · July 2023 to August 2023</p>
+<ul class="plain">
+<li>Analyzed Recurring Slope Lineae (RSL) on Mars using NASA HiRISE high-resolution orbital imagery to investigate potential transient liquid water activity on the Martian surface.</li>
+<li>Characterized hypersaline evaporitic basin mineralogy and geochemical analogues in the Rann of Kutch as a terrestrial astrobiological proxy for Mars; co-authored the abstract and poster "Rann of Kutch: A Potential Astrobiological Analogue for Mars," presented at MetMeSS 2023, Physical Research Laboratory, Ahmedabad.</li>
+</ul>
+
+<h3>Content Manager</h3>
+<p class="meta">Terre-X, The Geological Society · August 2019 to February 2023</p>
+<ul class="plain"><li>Edited and produced the department's student magazine and coordinated technical content for the institute's annual cultural festival, managing a small editorial team and cross-functional event logistics.</li></ul>
+</div>
+</section>
+
+<section class="log" id="publications">
+<div class="depth"><span>1,000 m<br>Record</span></div>
+<div class="body split">
+<div>
+<h2>Publications</h2>
+<ul class="plain">
+<li><b>Role of Geothermal Energy in Decarbonizing Data Centers in India.</b></li>
+<li><b>Rann of Kutch: A Potential Astrobiological Analogue for Mars.</b> Abstract and poster, MetMeSS 2023, Physical Research Laboratory, Ahmedabad. <a href="https://www.prl.res.in/~plas/metmess23/abstracts.pdf" target="_blank" rel="noopener">Abstract book (PDF)</a></li>
+<li><b>Departmental abstract volume (SPE).</b> <a href="https://drive.google.com/file/d/1eSNN8PYzidfYFhyLZEAxY1-ZOwx2-pcC/view?usp=drive_link" target="_blank" rel="noopener">Open on Google Drive</a></li>
+</ul>
+</div>
+<figure>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Long,_Recurring_Linear_Marking_on_Martian_Slope.jpg?width=700" alt="Mars slope with long dark streaks known as recurring slope lineae" width="683" height="720" loading="lazy">
+<figcaption>Recurring slope lineae on Mars. NASA/JPL-Caltech/Univ. of Arizona, public domain. <a href="https://commons.wikimedia.org/wiki/File:Long,_Recurring_Linear_Marking_on_Martian_Slope.jpg">Wikimedia Commons</a></figcaption>
+</figure>
+</div>
+</section>
+
+<section class="log" id="education">
+<div class="depth"><span>1,400 m<br>Education</span></div>
+<div class="body">
+<h2>Education</h2>
+<ul class="plain">
+<li><b>Indian Institute of Technology, Bombay.</b> Master of Technology, Geological and Earth Sciences/Geosciences, 2025 to 2027.</li>
+<li><b>College of Engineering, Guindy.</b> Master of Science, Geological and Earth Sciences/Geosciences, 2022 to 2024.</li>
+<li><b>Ram Lal Anand College.</b> Bachelor of Science, Geological and Earth Sciences/Geosciences, 2019 to 2022.</li>
+<li><b>Kendriya Vidyalaya.</b> 2007 to 2019.</li>
+</ul>
+</div>
+</section>
+
+<section class="log" id="honors">
+<div class="depth"><span>1,700 m<br>Honors</span></div>
+<div class="body">
+<h2>Honors, certifications and skills</h2>
+<div class="cols">
+<div><h3>Honors and awards</h3><ul>
+<li>Best Paper Presenter (PG Category): SURANG 2k24 National Technical Symposium, Dept. of Mining Engineering</li>
+<li>2-Time International Scholarship Recipient: SYMPLE s.r.l. &amp; International Association of Hydrogeologists (IAH Italy)</li>
+<li>2nd Prize, Departmental Group Quiz: Earth Sciences</li>
+<li>Trailblazer Award, IITB Water Sustainability &amp; Reuse Roadmap (2026)</li></ul></div>
+<div><h3>Certifications</h3><ul>
+<li>People's Water Data: A Hybrid Course on Water Quality</li>
+<li>Climate Change: Carbon Capture and Storage</li>
+<li>SustainX &amp; CO2 India Conclave</li>
+<li>edX Verified Certificate for Reservoir Geomechanics</li>
+<li>Online Course on Cross-Section Balancing in Structural Geology</li></ul></div>
+<div><h3>Top skills and languages</h3><ul>
+<li>Environmental Engineering</li><li>Mathematical Modeling</li><li>Analytical Models</li>
+<li>Languages: English, Saurashtra</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="log" id="contact">
+<div class="depth"><span>2,000 m<br>Contact</span></div>
+<div class="body">
+<h2>Contact</h2>
+<p>If you're hiring or want to collaborate on subsurface work, write to me.</p>
+<p><a href="mailto:geothermalenergyindia@gmail.com">geothermalenergyindia@gmail.com</a></p>
+<p class="btns"><a class="btn main" href="https://www.linkedin.com/in/gokulakrishnanjg/" target="_blank" rel="noopener">LinkedIn profile</a>
+<a class="btn alt" href="Gokula-Krishnan-JG-Resume.pdf">Resume (PDF)</a></p>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">Gokula Krishnan Jolin Ganesan, IIT Bombay. Photos from Wikimedia Commons; follow each caption link for the author and licence.</div></footer>
 </body>
 </html>
